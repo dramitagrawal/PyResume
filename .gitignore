@@ -1,0 +1,14 @@
+echo __pycache__/ > .gitignore
+echo *.pyc >> .gitignore
+echo .venv/ >> .gitignore
+echo venv/ >> .gitignore
+echo output/ >> .gitignore
+echo data/files/* >> .gitignore
+echo !data/files/.gitkeep >> .gitignore
+echo .streamlit/ >> .gitignore
+echo *.egg-info/ >> .gitignore
+echo dist/ >> .gitignore
+echo build/ >> .gitignore
+
+git add .gitignore
+git commit -m "Add Python .gitignore"

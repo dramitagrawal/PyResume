@@ -1,0 +1,15 @@
+app:
+  name: PyResume
+  version: "1.0.0"
+  tagline: "Standalone Resume Maker & Document Organizer"
+
+paths:
+  data_dir: "data"
+  resume_file: "data/resume.yaml"
+  files_dir: "data/files"
+  output_dir: "output"
+
+defaults:
+  theme: "classic"
+  name: ""
+  title: ""

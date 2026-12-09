@@ -1,0 +1,110 @@
+# PyResume – your source of truth (edit this file)
+
+basics:
+  name: "Amit Agrawal"
+  label: "Professor of Neurosurgery"
+  email: "amit.agrawal@example.edu"
+  phone: "+91-98765-43210"
+  url: "https://example.edu/amit"
+  summary: >
+    Neurosurgeon and academic with 20+ years of experience in clinical care,
+    research supervision, and medical education. Focus on neurotrauma,
+    spine surgery, and translational research.
+  location:
+    city: "Bhopal"
+    region: "Madhya Pradesh"
+    country: "India"
+  profiles:
+    - network: "ORCID"
+      url: "https://orcid.org/0000-0000-0000-0000"
+    - network: "Google Scholar"
+      url: "https://scholar.google.com/"
+    - network: "LinkedIn"
+      url: "https://linkedin.com/in/example"
+
+experience:
+  - organization: "AIIMS Bhopal"
+    position: "Professor & Head, Department of Neurosurgery"
+    start_date: "2018-01"
+    end_date: "Present"
+    summary: "Leading clinical services, research programmes, and postgraduate training."
+    highlights:
+      - "Established advanced neurotrauma unit"
+      - "Supervised multiple PhD and MCh candidates"
+      - "Introduced minimally invasive spine techniques"
+
+  - organization: "Previous Institution"
+    position: "Additional Professor"
+    start_date: "2012-06"
+    end_date: "2017-12"
+    summary: "Clinical neurosurgery and academic teaching."
+    highlights:
+      - "Published extensively in peer-reviewed journals"
+      - "Organised national CMEs and workshops"
+
+education:
+  - institution: "AIIMS New Delhi"
+    area: "Neurosurgery"
+    study_type: "MCh"
+    start_date: "2005"
+    end_date: "2008"
+  - institution: "University Medical College"
+    area: "Medicine"
+    study_type: "MBBS"
+    start_date: "1995"
+    end_date: "2000"
+
+skills:
+  - name: "Clinical"
+    keywords: ["Neurotrauma", "Spine Surgery", "Skull Base", "Pediatric Neurosurgery"]
+  - name: "Research"
+    keywords: ["Clinical Trials", "Systematic Reviews", "Medical Education Research"]
+  - name: "Leadership"
+    keywords: ["Department Administration", "Curriculum Design", "Mentorship"]
+
+projects:
+  - name: "Neurotrauma Registry"
+    description: "Institutional registry for traumatic brain injury outcomes."
+    highlights:
+      - "Prospective data collection since 2019"
+      - "Multiple publications from registry data"
+  - name: "DHR Young Faculty Mentorship"
+    description: "Research supervision under DHR Young Medical Faculty Ph.D. Programme."
+    keywords: ["PhD Supervision", "Grant Management"]
+
+publications:
+  - title: "Sample Publication Title on Neurotrauma Outcomes"
+    publisher: "Journal of Neurosurgery"
+    release_date: "2024"
+    url: ""
+  - title: "Another Key Paper on Spine Instrumentation"
+    publisher: "Spine Journal"
+    release_date: "2023"
+
+awards:
+  - title: "Best Teacher Award"
+    date: "2022"
+    awarder: "Institutional Academic Council"
+  - title: "Research Excellence Recognition"
+    date: "2021"
+    awarder: "State Medical Association"
+
+certificates:
+  - name: "Advanced Trauma Life Support"
+    date: "2020"
+    issuer: "ACS"
+    file: ""          # relative path inside data/files/
+  - name: "Fellowship in Minimally Invasive Spine"
+    date: "2016"
+    issuer: "International Society"
+    file: ""
+
+languages:
+  - language: "English"
+    fluency: "Fluent"
+  - language: "Hindi"
+    fluency: "Native"
+
+interests:
+  - name: "Medical Education"
+  - name: "Open Science & Reproducible Research"
